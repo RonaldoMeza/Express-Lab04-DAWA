@@ -1,0 +1,20 @@
+<%- include('partials/header') %>
+
+<section class="container py-5">
+  <h1 class="fw-bold mb-4">Servicios</h1>
+
+  <div class="row">
+    <% servicios.forEach(servicio => { %>
+      <div class="col-md-4 mb-3">
+        <div class="card card-hover shadow-sm p-4 h-100">
+          <h5 class="fw-bold">Servicio</h5>
+          <p><%= servicio %></p>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+
+  <a href="/" class="btn btn-secondary mt-3">Volver al inicio</a>
+</section>
+
+<%- include('partials/footer') %>

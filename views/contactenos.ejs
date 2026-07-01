@@ -1,0 +1,36 @@
+<%- include('partials/header') %>
+
+<section class="container py-5">
+  <div class="row">
+    <div class="col-md-5 mb-4">
+      <h1 class="fw-bold">Contáctenos</h1>
+      <p class="lead">Puedes comunicarte con nosotros mediante el siguiente formulario.</p>
+
+      <p><strong>Email:</strong> contacto@empresa.com</p>
+      <p><strong>Teléfono:</strong> 999 888 777</p>
+    </div>
+
+    <div class="col-md-7">
+      <form class="card shadow-sm p-4">
+        <div class="mb-3">
+          <label class="form-label">Nombre</label>
+          <input type="text" class="form-control" placeholder="Ingrese su nombre">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Correo</label>
+          <input type="email" class="form-control" placeholder="Ingrese su correo">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Mensaje</label>
+          <textarea class="form-control" rows="4" placeholder="Escriba su mensaje"></textarea>
+        </div>
+
+        <button type="button" class="btn btn-success">Enviar mensaje</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
